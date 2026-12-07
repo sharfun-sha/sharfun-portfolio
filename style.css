@@ -1,0 +1,389 @@
+
+/* =================================
+   SHARFUN NISHA S - PORTFOLIO CSS
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #172554;
+    --purple: #7655c9;
+    --gold: #c5a45e;
+    --white: #ffffff;
+    --light: #f7f6fb;
+    --text: #333b50;
+    --muted: #6b7280;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    font-family: 'Manrope', sans-serif;
+    color: var(--navy);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    background: white;
+    border-bottom: 1px solid #eeeeee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--navy);
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--purple);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, white, #f2efff);
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1.3fr 0.8fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.small-heading {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* PROFILE */
+
+.profile {
+    width: 290px;
+    height: 350px;
+    margin: auto;
+    border-radius: 22px;
+    overflow: hidden;
+    background: linear-gradient(140deg, #e8e1ff, #fff5dd);
+    border: 6px solid white;
+    box-shadow: 0 15px 40px #17255420;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    margin: 10px 8px 0 0;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: var(--navy);
+    color: white;
+}
+
+.btn-secondary {
+    color: var(--purple);
+    border: 1px solid var(--purple);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px #17255420;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: var(--muted);
+    max-width: 700px;
+}
+
+.gold-line {
+    width: 55px;
+    height: 3px;
+    background: var(--gold);
+    margin: 18px 0;
+}
+
+/* CARDS */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    padding: 26px;
+    background: white;
+    border: 1px solid #e9e7f1;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px #17255415;
+    border-color: #d4c9f3;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: var(--muted);
+}
+
+/* SKILLS */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.skill-tags span {
+    background: #f0edfb;
+    color: #5d45a8;
+    padding: 9px 17px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* PROJECTS */
+
+.project-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.project-header {
+    padding: 30px 25px;
+    background: linear-gradient(130deg, var(--navy), var(--purple));
+}
+
+.project-header h3 {
+    color: white;
+    font-size: 23px;
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info p {
+    color: var(--muted);
+}
+
+.project-link {
+    display: inline-block;
+    color: var(--purple);
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+/* PAGE BANNER */
+
+.page-banner {
+    padding: 70px 0;
+    background: linear-gradient(120deg, white, #f2efff);
+}
+
+.page-banner h1 {
+    font-size: 45px;
+    margin: 12px 0;
+}
+
+/* CONTACT */
+
+.contact-box {
+    padding: 25px;
+    background: var(--light);
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.contact-box a {
+    color: var(--purple);
+    overflow-wrap: anywhere;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background: var(--navy);
+    color: white;
+}
+
+footer p {
+    color: #eeeeee;
+}
+
+/* ANIMATION */
+
+.fade-in {
+    animation: fadeIn 0.9s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media(max-width: 850px) {
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile {
+        width: 230px;
+        height: 280px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .section-title {
+        font-size: 29px;
+    }
+
+    .page-banner h1 {
+        font-size: 35px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+}
